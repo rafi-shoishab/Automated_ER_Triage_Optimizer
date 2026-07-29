@@ -1,0 +1,24 @@
+# data
+data/raw/
+data/*.csv
+*.csv
+
+# models
+models/*
+!models/.gitkeep
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# os / editors
+.DS_Store
+.vscode/
+.idea/
